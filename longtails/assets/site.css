@@ -2096,6 +2096,31 @@ mjx-c.mjx-c39B::before {
   content: "\39B";
 }
 
+mjx-c.mjx-c2308.TEX-S1::before {
+  padding: 0.85em 0.472em 0.349em 0;
+  content: "\2308";
+}
+
+mjx-c.mjx-c2309.TEX-S1::before {
+  padding: 0.85em 0.472em 0.349em 0;
+  content: "\2309";
+}
+
+mjx-c.mjx-c2308::before {
+  padding: 0.75em 0.444em 0.25em 0;
+  content: "\2308";
+}
+
+mjx-c.mjx-c2309::before {
+  padding: 0.75em 0.444em 0.25em 0;
+  content: "\2309";
+}
+
+mjx-c.mjx-c1D446.TEX-I::before {
+  padding: 0.705em 0.645em 0.022em 0;
+  content: "S";
+}
+
 mjx-c.mjx-c224D::before {
   padding: 0.484em 0.778em 0 0;
   content: "\224D";
@@ -2141,11 +2166,6 @@ mjx-c.mjx-c56::before {
   content: "V";
 }
 
-mjx-c.mjx-c1D446.TEX-I::before {
-  padding: 0.705em 0.645em 0.022em 0;
-  content: "S";
-}
-
 mjx-c.mjx-c1D450.TEX-I::before {
   padding: 0.442em 0.433em 0.011em 0;
   content: "c";
@@ -2164,16 +2184,6 @@ mjx-c.mjx-c1D459.TEX-I::before {
 mjx-c.mjx-c1D439.TEX-I::before {
   padding: 0.68em 0.749em 0 0;
   content: "F";
-}
-
-mjx-c.mjx-c2308::before {
-  padding: 0.75em 0.444em 0.25em 0;
-  content: "\2308";
-}
-
-mjx-c.mjx-c2309::before {
-  padding: 0.75em 0.444em 0.25em 0;
-  content: "\2309";
 }
 
 mjx-c.mjx-c27E8::before {
@@ -2309,6 +2319,11 @@ mjx-c.mjx-c1D464.TEX-I::before {
 mjx-c.mjx-c62::before {
   padding: 0.694em 0.556em 0.011em 0;
   content: "b";
+}
+
+mjx-c.mjx-c4E::before {
+  padding: 0.683em 0.75em 0 0;
+  content: "N";
 }
 
 mjx-c.mjx-c1D712.TEX-I::before {
@@ -2611,14 +2626,19 @@ mjx-c.mjx-c2227::before {
   content: "\2227";
 }
 
-mjx-c.mjx-c4E::before {
-  padding: 0.683em 0.75em 0 0;
-  content: "N";
-}
-
 mjx-c.mjx-c22C2.TEX-S1::before {
   padding: 0.75em 0.833em 0.249em 0;
   content: "\22C2";
+}
+
+mjx-c.mjx-c4E.TEX-C::before {
+  padding: 0.789em 0.979em 0.05em 0;
+  content: "N";
+}
+
+mjx-c.mjx-c2119.TEX-A::before {
+  padding: 0.683em 0.611em 0 0;
+  content: "P";
 }
 
 mjx-c.mjx-c2224.TEX-A::before {
@@ -2636,16 +2656,6 @@ mjx-c.mjx-c3A8::before {
   content: "\3A8";
 }
 
-mjx-c.mjx-c2308.TEX-S1::before {
-  padding: 0.85em 0.472em 0.349em 0;
-  content: "\2308";
-}
-
-mjx-c.mjx-c2309.TEX-S1::before {
-  padding: 0.85em 0.472em 0.349em 0;
-  content: "\2309";
-}
-
 mjx-c.mjx-c49::before {
   padding: 0.683em 0.361em 0 0;
   content: "I";
@@ -2654,11 +2664,6 @@ mjx-c.mjx-c49::before {
 mjx-c.mjx-c4A.TEX-C::before {
   padding: 0.683em 0.839em 0.119em 0;
   content: "J";
-}
-
-mjx-c.mjx-c2119.TEX-A::before {
-  padding: 0.683em 0.611em 0 0;
-  content: "P";
 }
 
 mjx-c.mjx-c5A.TEX-C::before {
@@ -2671,11 +2676,6 @@ mjx-c.mjx-cAC::before {
   content: "\AC";
 }
 
-mjx-c.mjx-c4E.TEX-C::before {
-  padding: 0.789em 0.979em 0.05em 0;
-  content: "N";
-}
-
 mjx-c.mjx-c46::before {
   padding: 0.68em 0.653em 0 0;
   content: "F";
@@ -2684,6 +2684,16 @@ mjx-c.mjx-c46::before {
 mjx-c.mjx-c43.TEX-C::before {
   padding: 0.705em 0.527em 0.025em 0;
   content: "C";
+}
+
+mjx-c.mjx-c230A.TEX-S1::before {
+  padding: 0.85em 0.472em 0.349em 0;
+  content: "\230A";
+}
+
+mjx-c.mjx-c230B.TEX-S1::before {
+  padding: 0.85em 0.472em 0.349em 0;
+  content: "\230B";
 }
 
 mjx-c.mjx-c45.TEX-C::before {
@@ -2723,16 +2733,6 @@ mjx-c.mjx-c230A.TEX-S2::before {
 
 mjx-c.mjx-c230B.TEX-S2::before {
   padding: 1.15em 0.528em 0.649em 0;
-  content: "\230B";
-}
-
-mjx-c.mjx-c230A.TEX-S1::before {
-  padding: 0.85em 0.472em 0.349em 0;
-  content: "\230A";
-}
-
-mjx-c.mjx-c230B.TEX-S1::before {
-  padding: 0.85em 0.472em 0.349em 0;
   content: "\230B";
 }
 
