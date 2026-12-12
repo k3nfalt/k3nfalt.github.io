@@ -2186,6 +2186,36 @@ mjx-c.mjx-c1D439.TEX-I::before {
   content: "F";
 }
 
+mjx-c.mjx-c39E::before {
+  padding: 0.677em 0.667em 0 0;
+  content: "\39E";
+}
+
+mjx-c.mjx-c7D.TEX-S4::before {
+  padding: 1.75em 0.806em 1.249em 0;
+  content: "}";
+}
+
+mjx-c.mjx-c50::before {
+  padding: 0.683em 0.681em 0 0;
+  content: "P";
+}
+
+mjx-c.mjx-c2119.TEX-A::before {
+  padding: 0.683em 0.611em 0 0;
+  content: "P";
+}
+
+mjx-c.mjx-c230A.TEX-S2::before {
+  padding: 1.15em 0.528em 0.649em 0;
+  content: "\230A";
+}
+
+mjx-c.mjx-c230B.TEX-S2::before {
+  padding: 1.15em 0.528em 0.649em 0;
+  content: "\230B";
+}
+
 mjx-c.mjx-c27E8::before {
   padding: 0.75em 0.389em 0.25em 0;
   content: "\27E8";
@@ -2299,11 +2329,6 @@ mjx-c.mjx-c7B.TEX-S2::before {
 mjx-c.mjx-c7D.TEX-S2::before {
   padding: 1.15em 0.667em 0.649em 0;
   content: "}";
-}
-
-mjx-c.mjx-c39E::before {
-  padding: 0.677em 0.667em 0 0;
-  content: "\39E";
 }
 
 mjx-c.mjx-c57.TEX-C::before {
@@ -2491,11 +2516,6 @@ mjx-c.mjx-c1D704.TEX-I::before {
   content: "\3B9";
 }
 
-mjx-c.mjx-c7D.TEX-S4::before {
-  padding: 1.75em 0.806em 1.249em 0;
-  content: "}";
-}
-
 mjx-c.mjx-c48.TEX-C::before {
   padding: 0.683em 0.845em 0.048em 0;
   content: "H";
@@ -2549,11 +2569,6 @@ mjx-c.mjx-c2248::before {
 mjx-c.mjx-c398::before {
   padding: 0.705em 0.778em 0.022em 0;
   content: "\398";
-}
-
-mjx-c.mjx-c50::before {
-  padding: 0.683em 0.681em 0 0;
-  content: "P";
 }
 
 mjx-c.mjx-c4C.TEX-C::before {
@@ -2634,11 +2649,6 @@ mjx-c.mjx-c22C2.TEX-S1::before {
 mjx-c.mjx-c4E.TEX-C::before {
   padding: 0.789em 0.979em 0.05em 0;
   content: "N";
-}
-
-mjx-c.mjx-c2119.TEX-A::before {
-  padding: 0.683em 0.611em 0 0;
-  content: "P";
 }
 
 mjx-c.mjx-c2224.TEX-A::before {
@@ -2724,16 +2734,6 @@ mjx-c.mjx-c47.TEX-C::before {
 mjx-c.mjx-c1D711.TEX-I::before {
   padding: 0.442em 0.654em 0.218em 0;
   content: "\3C6";
-}
-
-mjx-c.mjx-c230A.TEX-S2::before {
-  padding: 1.15em 0.528em 0.649em 0;
-  content: "\230A";
-}
-
-mjx-c.mjx-c230B.TEX-S2::before {
-  padding: 1.15em 0.528em 0.649em 0;
-  content: "\230B";
 }
 
 mjx-c.mjx-c28.TEX-B::before {
