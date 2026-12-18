@@ -285,6 +285,7 @@
   <url><loc>https://k3nfalt.github.io/longtails/setups/HighDimensionalAverageMixingMarkovSmoothNonconvex/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/results/BiasedNoiseLowerBound/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/HighDimensionalBiasedNoiseNonconvex/</loc></url>
+  <url><loc>https://k3nfalt.github.io/longtails/results/BitBudgetedSmoothNonconvexLowerBound/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/HighDimensionalBitBudgetedSmoothNonconvex/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/results/BlockHeterogeneousLowerBound/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/HighDimensionalBlockHeterogeneousNonconvex/</loc></url>
@@ -293,6 +294,7 @@
   <url><loc>https://k3nfalt.github.io/longtails/setups/HighDimensionalConstrainedQuasar/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/results/CorruptedFirstOrderLowerBound/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/HighDimensionalCorruptedFirstOrderNonconvex/</loc></url>
+  <url><loc>https://k3nfalt.github.io/longtails/results/CorruptedSharpConvexLowerBound/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/HighDimensionalCorruptedSharpConvex/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/results/EllSmoothNonconvexLowerBound/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/HighDimensionalEllSmoothNonconvex/</loc></url>
@@ -310,6 +312,7 @@
   <url><loc>https://k3nfalt.github.io/longtails/setups/HighDimensionalHessianStableSkewMonotone/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/results/HighProbabilityStationarityLowerBound/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/HighDimensionalHighProbabilityStationarity/</loc></url>
+  <url><loc>https://k3nfalt.github.io/longtails/results/HolderSmoothNonconvexLowerBound/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/HighDimensionalHolderSmoothNonconvex/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/results/MeanSquaredSmoothPLLowerBound/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/HighDimensionalMeanSquaredSmoothPL/</loc></url>
@@ -465,6 +468,7 @@
   <url><loc>https://k3nfalt.github.io/longtails/setups/RelativeDiscrepancyPL/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/results/FairRelativeEnergyNonconvex/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/RelativeEnergySymmetricNonconvex/</loc></url>
+  <url><loc>https://k3nfalt.github.io/longtails/setups/RelativeErrorMonotone/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/results/AcceleratedRelativeErrorConvex/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/results/TwoLevelRelativeErrorConvex/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/RelativeErrorSmoothConvex/</loc></url>
@@ -472,6 +476,7 @@
   <url><loc>https://k3nfalt.github.io/longtails/setups/RelativeGeneralizedSmoothConvex/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/results/AcceleratedRelativeQuasar/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/RelativeGradientStrongQuasar/</loc></url>
+  <url><loc>https://k3nfalt.github.io/longtails/setups/RelativeQuasiStrongRoot/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/results/ReshuffledLinearDecayLastIterate/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/setups/ReshuffledSmoothConvex/</loc></url>
   <url><loc>https://k3nfalt.github.io/longtails/results/RhoSmoothConvexLowerBound/</loc></url>
