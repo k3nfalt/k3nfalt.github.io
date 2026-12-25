@@ -2,6 +2,24 @@
 
 publications:
     - publication:
+        latex: '\item \textit{Tyurin A.} \normalfont Optimality in Decentralized Optimization under Bandwidth Constraints // In International Conference on Learning Representations. 2027. (ICLR 2027)'
+        links:
+            - link:
+                name: "arXiv"
+                url: "https://arxiv.org/pdf/2603.20735"
+    - publication:
+        latex: '\item \item \textit{Tyurin A.} \normalfont Bridging the Gap Between Homogeneous and Heterogeneous Asynchronous Optimization Is Surprisingly Difficult // In International Conference on Learning Representations. 2027. (ICLR 2027)'
+        links:
+            - link:
+                name: "arXiv"
+                url: "https://arxiv.org/pdf/2609.17483"
+    - publication:
+        latex: '\item \textit{Tyurin A.} \normalfont Global Convergence of Gradient Descent for Score Matching in Gaussian Mixtures via Reverse Fisher Divergence // In International Conference on Learning Representations. 2027. (ICLR 2027)'
+        links:
+            - link:
+                name: "arXiv"
+                url: "https://arxiv.org/pdf/2606.19876"
+    - publication:
         latex: '\item \textit{Begunov G., Tyurin A.} \normalfont Scalable Distributed Stochastic Optimization via Bidirectional Compression: Beyond Pessimistic Limits // In Advances in Neural Information Processing Systems. 2026. (NeurIPS 2026)'
         links:
             - link:
